@@ -13,8 +13,8 @@
     "urgency_signal": "The issue started after the update last Tuesday, implying a time-sensitive resolution is needed to restore access.",
     "routing_queue": "Engineering",
     "escalation_flag": false,
-    "human_summary": "The customer is unable to log in due to a 403 error, which began after the update last Tuesday. This issue is likely related to the recent changes and is blocking the customer's work. Recommended action is to investigate the cause of the 403 error and provide a resolution to restore access to the customer's account.",
-    "processed_at": "2026-04-17T08:44:10.025461+00:00"
+    "human_summary": "The customer is unable to log in due to a 403 error, which began after the last update. This issue is likely related to the recent changes and is blocking the customer's work. Recommended action is to investigate the cause of the 403 error and provide a resolution to restore access to the customer's account.",
+    "processed_at": "2026-04-17T08:47:00.988828+00:00"
   },
   {
     "message_id": "MSG-002",
@@ -23,13 +23,13 @@
     "category": "Feature Request",
     "priority": "Low",
     "confidence_score": 90,
-    "core_issue": "The customer is requesting a bulk export feature for audit logs to improve their compliance workflow.",
+    "core_issue": "The customer is requesting a bulk export feature for audit logs to improve efficiency in their compliance-heavy organization.",
     "identifiers": [],
     "urgency_signal": "None detected",
     "routing_queue": "Product",
     "escalation_flag": false,
-    "human_summary": "The customer is a compliance-heavy organization seeking to improve their workflow efficiency by implementing a bulk export feature for audit logs. They believe this feature would save them hours of work every month. The support team can consider this feature request for future development to enhance the customer's experience and improve their compliance management.",
-    "processed_at": "2026-04-17T08:44:11.050284+00:00"
+    "human_summary": "The customer is requesting a new feature to export audit logs in bulk, which would help their organization save time and improve compliance. This is a feature request with no immediate urgency or impact on current functionality. The development team can consider this request for future updates.",
+    "processed_at": "2026-04-17T08:47:01.802886+00:00"
   },
   {
     "message_id": "MSG-003",
@@ -38,15 +38,15 @@
     "category": "Billing Issue",
     "priority": "High",
     "confidence_score": 90,
-    "core_issue": "The customer is being charged $1,240 on invoice #8821, which exceeds their expected contract rate of $980/month.",
+    "core_issue": "The customer is being charged $1,240 instead of their contracted rate of $980/month on invoice #8821",
     "identifiers": [
       "Invoice #8821"
     ],
-    "urgency_signal": "The customer is experiencing a billing discrepancy of $260, which may indicate an error or overcharge.",
+    "urgency_signal": "The customer is experiencing a billing discrepancy of $260, which is a significant amount and needs to be resolved promptly",
     "routing_queue": "Billing",
     "escalation_flag": false,
-    "human_summary": "The customer has reported a billing discrepancy on invoice #8821, with a charge of $1,240 exceeding their expected contract rate of $980/month. This issue should be investigated and resolved promptly to avoid any further overcharging. A review of the customer's contract and billing history is recommended to determine the cause of the discrepancy.",
-    "processed_at": "2026-04-17T08:44:11.770883+00:00"
+    "human_summary": "The customer has reported a billing discrepancy on invoice #8821, with a charge of $1,240 instead of their expected $980/month. This is a high-priority issue as it involves a significant billing error. The support team should investigate and resolve this issue as soon as possible to prevent any further discrepancies and ensure the customer's trust in the billing process.",
+    "processed_at": "2026-04-17T08:47:02.548530+00:00"
   },
   {
     "message_id": "MSG-004",
@@ -60,8 +60,8 @@
     "urgency_signal": "None detected",
     "routing_queue": "IT/Security",
     "escalation_flag": false,
-    "human_summary": "The customer is evaluating a potential switch to Okta as their authentication provider and is seeking information on setting up SSO. They appear to be in the research phase and are not reporting any urgent issues. A response providing guidance on Okta SSO setup or directing them to relevant documentation would be appropriate.",
-    "processed_at": "2026-04-17T08:44:12.488530+00:00"
+    "human_summary": "The customer is evaluating a potential switch to Okta as their authentication provider and is seeking information on setting up SSO. They appear to be in the research phase and are not reporting any urgent issues. A support response providing guidance on Okta SSO setup or directing them to relevant documentation would be appropriate.",
+    "processed_at": "2026-04-17T08:47:03.171642+00:00"
   },
   {
     "message_id": "MSG-005",
@@ -70,12 +70,12 @@
     "category": "Incident/Outage",
     "priority": "High",
     "confidence_score": 95,
-    "core_issue": "The customer's dashboard stopped loading for multiple users around 2pm EST.",
+    "core_issue": "The customer's dashboard stopped loading, affecting multiple users.",
     "identifiers": [],
-    "urgency_signal": "Multiple users are affected and the issue is impacting their work, indicating a high level of urgency.",
+    "urgency_signal": "Multiple users are affected and the issue is ongoing since 2pm EST.",
     "routing_queue": "Escalation Queue",
     "escalation_flag": true,
-    "human_summary": "The customer is reporting a dashboard outage affecting multiple users, which they've confirmed is not an issue on their end. Immediate attention is required to resolve this incident and restore service. Recommended action is to investigate and resolve the root cause as soon as possible.",
-    "processed_at": "2026-04-17T08:44:13.592178+00:00"
+    "human_summary": "The customer is reporting a dashboard outage affecting multiple users, which they've confirmed is not an issue on their end. Immediate attention is required to resolve this incident and restore service. Recommend checking server status and investigating potential causes.",
+    "processed_at": "2026-04-17T08:47:03.850433+00:00"
   }
 ]
