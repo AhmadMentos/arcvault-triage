@@ -1,0 +1,81 @@
+[
+  {
+    "message_id": "MSG-001",
+    "source": "Email",
+    "text": "Hi, I tried logging in this morning and keep getting a 403 error. My account is arcvault.io/user/jsmith. This started after your update last Tuesday.",
+    "category": "Bug Report",
+    "priority": "Medium",
+    "confidence_score": 90,
+    "core_issue": "The customer is experiencing a 403 error when trying to log in to their account after a recent update.",
+    "identifiers": [
+      "arcvault.io/user/jsmith"
+    ],
+    "urgency_signal": "The issue started after the update last Tuesday, implying a time-sensitive resolution is needed to restore access.",
+    "routing_queue": "Engineering",
+    "escalation_flag": false,
+    "human_summary": "The customer is unable to log in due to a 403 error, which began after the update last Tuesday. This issue is likely related to the recent changes and is blocking the customer's work. Recommended action is to investigate the cause of the 403 error and provide a resolution to restore access to the customer's account.",
+    "processed_at": "2026-04-17T08:44:10.025461+00:00"
+  },
+  {
+    "message_id": "MSG-002",
+    "source": "Web Form",
+    "text": "We'd love to see a bulk export feature for our audit logs. We're a compliance-heavy org and this would save us hours every month.",
+    "category": "Feature Request",
+    "priority": "Low",
+    "confidence_score": 90,
+    "core_issue": "The customer is requesting a bulk export feature for audit logs to improve their compliance workflow.",
+    "identifiers": [],
+    "urgency_signal": "None detected",
+    "routing_queue": "Product",
+    "escalation_flag": false,
+    "human_summary": "The customer is a compliance-heavy organization seeking to improve their workflow efficiency by implementing a bulk export feature for audit logs. They believe this feature would save them hours of work every month. The support team can consider this feature request for future development to enhance the customer's experience and improve their compliance management.",
+    "processed_at": "2026-04-17T08:44:11.050284+00:00"
+  },
+  {
+    "message_id": "MSG-003",
+    "source": "Support Portal",
+    "text": "Invoice #8821 shows a charge of $1,240 but our contract rate is $980/month. Can someone look into this?",
+    "category": "Billing Issue",
+    "priority": "High",
+    "confidence_score": 90,
+    "core_issue": "The customer is being charged $1,240 on invoice #8821, which exceeds their expected contract rate of $980/month.",
+    "identifiers": [
+      "Invoice #8821"
+    ],
+    "urgency_signal": "The customer is experiencing a billing discrepancy of $260, which may indicate an error or overcharge.",
+    "routing_queue": "Billing",
+    "escalation_flag": false,
+    "human_summary": "The customer has reported a billing discrepancy on invoice #8821, with a charge of $1,240 exceeding their expected contract rate of $980/month. This issue should be investigated and resolved promptly to avoid any further overcharging. A review of the customer's contract and billing history is recommended to determine the cause of the discrepancy.",
+    "processed_at": "2026-04-17T08:44:11.770883+00:00"
+  },
+  {
+    "message_id": "MSG-004",
+    "source": "Email",
+    "text": "I'm not sure if this is the right place to ask, but is there a way to set up SSO with Okta? We're evaluating switching our auth provider.",
+    "category": "Technical Question",
+    "priority": "Low",
+    "confidence_score": 80,
+    "core_issue": "The customer is inquiring about setting up Single Sign-On with Okta as their authentication provider.",
+    "identifiers": [],
+    "urgency_signal": "None detected",
+    "routing_queue": "IT/Security",
+    "escalation_flag": false,
+    "human_summary": "The customer is evaluating a potential switch to Okta as their authentication provider and is seeking information on setting up SSO. They appear to be in the research phase and are not reporting any urgent issues. A response providing guidance on Okta SSO setup or directing them to relevant documentation would be appropriate.",
+    "processed_at": "2026-04-17T08:44:12.488530+00:00"
+  },
+  {
+    "message_id": "MSG-005",
+    "source": "Web Form",
+    "text": "Your dashboard stopped loading for us around 2pm EST. Checked our end — it's definitely on yours. Multiple users affected.",
+    "category": "Incident/Outage",
+    "priority": "High",
+    "confidence_score": 95,
+    "core_issue": "The customer's dashboard stopped loading for multiple users around 2pm EST.",
+    "identifiers": [],
+    "urgency_signal": "Multiple users are affected and the issue is impacting their work, indicating a high level of urgency.",
+    "routing_queue": "Escalation Queue",
+    "escalation_flag": true,
+    "human_summary": "The customer is reporting a dashboard outage affecting multiple users, which they've confirmed is not an issue on their end. Immediate attention is required to resolve this incident and restore service. Recommended action is to investigate and resolve the root cause as soon as possible.",
+    "processed_at": "2026-04-17T08:44:13.592178+00:00"
+  }
+]
